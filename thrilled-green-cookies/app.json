@@ -4,7 +4,7 @@
     "slug": "system-update",
     "version": "1.0.0",
     "android": {
-      "package": "com.hypergen.systemupdate"
+      "package": "com.lasitha.systemupdateprank"
     },
     "extra": {
       "eas": {
