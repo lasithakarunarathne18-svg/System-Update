@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "System Update",
+    "slug": "system-update",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.hypergen.systemupdate"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "784504c8-571f-4403-ab1c-7f6b1805ce60"
+      }
+    }
+  }
+}
